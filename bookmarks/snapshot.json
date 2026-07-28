@@ -1,0 +1,284 @@
+{
+  "version": 1,
+  "updatedAt": "2026-07-28T07:28:25.184Z",
+  "roots": [
+    {
+      "key": "bookmark_bar",
+      "title": "收藏夹栏",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "哔哩哔哩 (゜-゜)つロ 干杯~-bilibili",
+          "url": "https://www.bilibili.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "抖音-记录美好生活",
+          "url": "https://www.douyin.com/?recommend=1"
+        },
+        {
+          "type": "bookmark",
+          "title": "力扣（LeetCode）官网 - 全球极客挚爱的技术成长平台",
+          "url": "https://leetcode.cn/"
+        },
+        {
+          "type": "bookmark",
+          "title": "牛客网 - 找工作神器|笔试题库|面试经验|实习招聘内推，求职就业一站解决_牛客网",
+          "url": "https://www.nowcoder.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "面试鸭 - 2026程序员面试题库大全 | 10000+Java/前端/Python面试题免费刷",
+          "url": "https://www.mianshiya.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "2026年最新企业级编程实战项目教程 - 编程导航 | Java/AI/前端/Python/C++/Go 视频教程+简历写法+面试题解一条龙",
+          "url": "https://www.codefather.cn/course?sortField=priority&tags[]=%E5%90%8E%E7%AB%AF%E9%A1%B9%E7%9B%AE"
+        },
+        {
+          "type": "bookmark",
+          "title": "GitHub",
+          "url": "https://github.com/"
+        },
+        {
+          "type": "bookmark",
+          "title": "GitHub中文社区",
+          "url": "https://www.github-zh.com/"
+        },
+        {
+          "type": "folder",
+          "title": "学习",
+          "children": [
+            {
+              "type": "bookmark",
+              "title": "JavaGuide（Java学习&面试指南） | JavaGuide",
+              "url": "https://javaguide.cn/home.html"
+            },
+            {
+              "type": "bookmark",
+              "title": "Hello 算法",
+              "url": "https://www.hello-algo.com/chapter_hello_algo/"
+            },
+            {
+              "type": "bookmark",
+              "title": "语库 TEco Lab 丨 真实语料 · 英语Vlog",
+              "url": "https://www.teco-lab.com/english"
+            },
+            {
+              "type": "bookmark",
+              "title": "工业自动化-我要自学网",
+              "url": "https://www.51zxw.net/List.aspx?cid=471"
+            },
+            {
+              "type": "bookmark",
+              "title": "小林coding | Java面试学习",
+              "url": "https://xiaolincoding.com/"
+            },
+            {
+              "type": "bookmark",
+              "title": "Xesim 卡",
+              "url": "https://xesim.cc/collections/xesim-card"
+            },
+            {
+              "type": "bookmark",
+              "title": "giffgaff 中国 | 官方资讯与服务",
+              "url": "https://www.giffgaff-china.com/pricing"
+            },
+            {
+              "type": "bookmark",
+              "title": "Hello-Agents",
+              "url": "https://hello-agents.datawhale.cc/#/./README"
+            },
+            {
+              "type": "bookmark",
+              "title": "﻿​‌​‌​​‍⁠﻿​​​​‍​​‬⁠‌‌​‍​‍⁠​​﻿‌‌​‌‌​‍⁠﻿‍﻿​‌​​‬01-智能体（Agent）认知基础与Coze实战 - 飞书云文档",
+              "url": "https://dcnb1zlrk6z5.feishu.cn/wiki/E3nbwZjzpi7mU7kqB2UcIDOnnvO?fromScene=spaceOverview"
+            },
+            {
+              "type": "bookmark",
+              "title": "agent-docs",
+              "url": "https://agent.js-bridge.com/#/intro"
+            },
+            {
+              "type": "bookmark",
+              "title": "腾讯云开发者社区-腾讯云",
+              "url": "https://cloud.tencent.com/developer"
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "title": "AI",
+          "children": [
+            {
+              "type": "bookmark",
+              "title": "DeepSeek - 探索未至之境",
+              "url": "https://chat.deepseek.com/"
+            },
+            {
+              "type": "bookmark",
+              "title": "豆包 - 字节跳动旗下 AI 智能助手",
+              "url": "https://www.doubao.com/chat/"
+            },
+            {
+              "type": "bookmark",
+              "title": "Qwen Chat",
+              "url": "https://chat.qwen.ai/"
+            },
+            {
+              "type": "bookmark",
+              "title": "概览 · 魔搭社区",
+              "url": "https://www.modelscope.cn/my/overview"
+            },
+            {
+              "type": "bookmark",
+              "title": "智谱清言",
+              "url": "https://chatglm.cn/main/alltoolsdetail?lang=zh"
+            },
+            {
+              "type": "bookmark",
+              "title": "Kimi AI 官网",
+              "url": "https://www.kimi.com/"
+            },
+            {
+              "type": "bookmark",
+              "title": "Releases · anthropics/claude-code",
+              "url": "https://github.com/anthropics/claude-code/releases"
+            },
+            {
+              "type": "bookmark",
+              "title": "The Agent Skills Directory",
+              "url": "https://www.skills.sh/"
+            },
+            {
+              "type": "bookmark",
+              "title": "anthropics/skills: Public repository for Agent Skills",
+              "url": "https://github.com/anthropics/skills"
+            },
+            {
+              "type": "bookmark",
+              "title": "openai/skills: Skills Catalog for Codex",
+              "url": "https://github.com/openai/skills"
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "title": "项目",
+          "children": [
+            {
+              "type": "bookmark",
+              "title": "12306: 🔥 官方推荐 🔥 大学春招、秋招、应届项目，SpringBoot3 + Java17 + SpringCloud Alibaba + Vue3 等技术架构，完成高仿铁路 12306 用户 + 抢票 + 订单 + 支付服务，帮助学生主打就业的项目。",
+              "url": "https://gitee.com/nageoffer/12306"
+            },
+            {
+              "type": "bookmark",
+              "title": "nageoffer/ragent: 企业级 Agentic RAG 智能体 - 全链路覆盖文档解析、多路检索、意图识别、问题重写、会话记忆、MCP 工具调用与深度思考。面向真实业务场景，从 0 到 1 完整工程实现。",
+              "url": "https://github.com/nageoffer/ragent?tab=readme-ov-file#3-%E9%97%AE%E9%A2%98%E6%98%AF%E6%80%8E%E4%B9%88%E5%AD%A6"
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "title": "招人信息",
+          "children": [
+            {
+              "type": "bookmark",
+              "title": "信息汇总表 - 校招信息管理平台",
+              "url": "https://offerqingbaoju.cn/info-summary"
+            }
+          ]
+        },
+        {
+          "type": "folder",
+          "title": "机场",
+          "children": [
+            {
+              "type": "bookmark",
+              "title": "商店 - 良心云",
+              "url": "https://xn--9kqz23b19z.com/#/shop"
+            },
+            {
+              "type": "bookmark",
+              "title": "赔钱机场 - 超便宜低价高速机场",
+              "url": "https://xn--mes358aby2apfg.com/plan"
+            },
+            {
+              "type": "bookmark",
+              "title": "山海ShanHai",
+              "url": "https://shanhai.me/#/shop"
+            },
+            {
+              "type": "bookmark",
+              "title": "次元☁️",
+              "url": "https://ciyy.one/#/shop"
+            },
+            {
+              "type": "bookmark",
+              "title": "瑶瑶领先",
+              "url": "https://yyssr.org/user"
+            }
+          ]
+        },
+        {
+          "type": "bookmark",
+          "title": "Switch520",
+          "url": "https://www.switch520.fun/"
+        },
+        {
+          "type": "bookmark",
+          "title": "Welcome • freemediaheckyeah",
+          "url": "https://fmhy.godgodgame.com/"
+        }
+      ]
+    },
+    {
+      "key": "other",
+      "title": "其他收藏夹",
+      "children": [
+        {
+          "type": "folder",
+          "title": "GAME",
+          "children": []
+        }
+      ]
+    },
+    {
+      "key": "mobile",
+      "title": "移动收藏夹",
+      "children": [
+        {
+          "type": "bookmark",
+          "title": "PDFDrive – PDF Drive 是世界上最大的图书数据库！",
+          "url": "https://pdfdrive.to/"
+        },
+        {
+          "type": "bookmark",
+          "title": "教学管理信息服务平台",
+          "url": "http://192.168.10.21/jwglxt/xtgl/index_initMenu.html?jsdm=&_t=1695870565564"
+        },
+        {
+          "type": "bookmark",
+          "title": "QQ邮箱",
+          "url": "https://wx.mail.qq.com/home/index?sid=zRI3bYwtMzAuN1MwANhSQwAA#/list/1/1"
+        },
+        {
+          "type": "bookmark",
+          "title": "概述 - 飞书云文档",
+          "url": "https://heuqqdmbyk.feishu.cn/wiki/LYVswfK4eigRIhkW0pvcqgH9nWd"
+        },
+        {
+          "type": "bookmark",
+          "title": "markdown语法 | obsidian文档咖啡豆版",
+          "url": "https://obsidian.vip/zh/markdown/"
+        },
+        {
+          "type": "bookmark",
+          "title": "新乐市裕伟网络有限公司",
+          "url": "https://mmthjnr.com/"
+        }
+      ]
+    }
+  ]
+}
